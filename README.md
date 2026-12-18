@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/sunnymoremore/sunnymoremore/releases/download/github-contributions/github-snake.svg" alt="snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/sunnymoremore/sunnymoremore/main/github-snake.svg" alt="snake" width="100%" />
 </p>
 
 <div align="center">
@@ -18,7 +18,7 @@
 </div>
 
 <p align="center">
-  <img src="https://github.com/sunnymoremore/sunnymoremore/releases/download/github-contributions/github-activity.svg" alt="activity" width="92%" />
+  <img src="https://raw.githubusercontent.com/sunnymoremore/sunnymoremore/main/github-activity.svg" alt="activity" width="92%" />
 </p>
 
 <div align="center">
