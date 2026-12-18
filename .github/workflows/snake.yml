@@ -1,0 +1,17 @@
+name: GitHub Snake Game
+# Actions 额度 2027-01-01 重置后自动生效；当前由 Gitea 侧生成同名 snake.svg 推到 GitHub Release。
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/github-profile-snake@main
+        with:
+          github_code: sunnymoremore
+          release_tag_name: "github-contributions"
+          commit_message: "chore: update snake svg"
